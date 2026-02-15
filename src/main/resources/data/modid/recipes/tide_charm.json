@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " P ",
+    "PCP",
+    " P "
+  ],
+  "key": {
+    "P": {
+      "item": "minecraft:prismarine_crystals"
+    },
+    "C": {
+      "item": "modid:arcane_shard"
+    }
+  },
+  "result": {
+    "id": "modid:tide_charm",
+    "count": 1
+  }
+}

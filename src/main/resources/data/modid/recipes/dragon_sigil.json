@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "MNM",
+    "NEN",
+    "MNM"
+  ],
+  "key": {
+    "M": {
+      "item": "modid:mythril_ingot"
+    },
+    "N": {
+      "item": "minecraft:nether_star"
+    },
+    "E": {
+      "item": "minecraft:ender_eye"
+    }
+  },
+  "result": {
+    "id": "modid:dragon_sigil",
+    "count": 1
+  }
+}
