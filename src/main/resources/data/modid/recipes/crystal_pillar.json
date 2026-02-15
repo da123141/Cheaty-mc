@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "C",
+    "C"
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:purpur_block"
+    }
+  },
+  "result": {
+    "id": "modid:crystal_pillar",
+    "count": 2
+  }
+}

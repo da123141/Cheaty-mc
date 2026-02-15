@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "III",
+    "III",
+    "III"
+  ],
+  "key": {
+    "I": {
+      "item": "modid:celestial_ingot"
+    }
+  },
+  "result": {
+    "id": "modid:skyforged_block",
+    "count": 1
+  }
+}
