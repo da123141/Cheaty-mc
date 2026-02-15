@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "modid:moonstone_bricks"
+  },
+  "result": "modid:moonstone_tiles",
+  "count": 1
+}

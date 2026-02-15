@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SES",
+    "ETE",
+    "SES"
+  ],
+  "key": {
+    "S": {
+      "item": "minecraft:sculk"
+    },
+    "E": {
+      "item": "minecraft:echo_shard"
+    },
+    "T": {
+      "item": "minecraft:totem_of_undying"
+    }
+  },
+  "result": {
+    "id": "modid:warden_totem",
+    "count": 1
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:shapeless",
+  "ingredients": [
+    {
+      "item": "modid:mythril_ingot"
+    }
+  ],
+  "result": {
+    "id": "modid:mythril_nugget",
+    "count": 9
+  }
+}
